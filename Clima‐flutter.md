@@ -1,5 +1,3 @@
-# Clima Flutter
-
 Aplicación móvil de clima desarrollada en Flutter, siguiendo principios de Arquitectura Limpia y un enfoque modular. Permite consultar el clima en tiempo real ofreciendo una experiencia moderna, fluida y personalizable.
 
 # *Características principales*
